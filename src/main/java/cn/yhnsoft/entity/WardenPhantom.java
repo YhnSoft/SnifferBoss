@@ -57,7 +57,7 @@ public final class WardenPhantom extends Warden {
     }
 
     public static AttributeSupplier.Builder createAttributes() {
-        return Warden.createAttributes().add(Attributes.MAX_HEALTH, 250.0D)
+        return Warden.createAttributes().add(Attributes.MAX_HEALTH, 50.0D)
                 .add(Attributes.MOVEMENT_SPEED, MOVE_SPEED)
                 .add(Attributes.ATTACK_DAMAGE, MELEE_DAMAGE);
     }
