@@ -1,0 +1,8 @@
+{
+  "entity.snifferboss.sniffer_boss": "嗅探兽首领",
+  "entity.snifferboss.sniffer_phantom": "嗅探兽虚影",
+  "entity.snifferboss.warden_phantom": "坚守者虚影",
+  "entity.snifferboss.execution_seal": "古代处决印阵",
+  "item.snifferboss.sniffer_boss_spawn_egg": "嗅探兽首领刷怪蛋",
+  "boss_bar.snifferboss.sniffer_boss": "%s"
+}

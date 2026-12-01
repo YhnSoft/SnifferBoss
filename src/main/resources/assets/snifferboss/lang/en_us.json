@@ -1,0 +1,8 @@
+{
+  "entity.snifferboss.sniffer_boss": "Sniffer Boss",
+  "entity.snifferboss.sniffer_phantom": "Sniffer Phantom",
+  "entity.snifferboss.warden_phantom": "Warden Phantom",
+  "entity.snifferboss.execution_seal": "Execution Seal",
+  "item.snifferboss.sniffer_boss_spawn_egg": "Sniffer Boss Spawn Egg",
+  "boss_bar.snifferboss.sniffer_boss": "%s"
+}
